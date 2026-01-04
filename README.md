@@ -73,6 +73,4 @@ LoomX is an AI-powered automated inspection system designed to detect and classi
 -   `uploads/`: Temporary directory for uploaded and processed images (created at runtime).
 -   `runs/`: Directory where Ultralytics saves prediction results (ignored in git).
 
-## License
 
-[MIT](LICENSE)
